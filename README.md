@@ -1,60 +1,9 @@
-<!--
-  =============================================================================
-  QUICK CUSTOMIZATION CHECKLIST (invisible on GitHub)
-  =============================================================================
-  Search and replace these placeholders before pushing to your profile repo
-  (a public repo named the exact same as your GitHub username):
-
-  1. YOUR_GITHUB_USERNAME        -> your GitHub handle (updates stats, streak,
-                                    activity graph, visitor badge & repo links)
-  2. wallet-transaction-system   -> exact repo name for Wallet Transaction System
-  3. sentinel-ai                 -> exact repo name for SentinelAI
-  4. YOUR_LINKEDIN_HANDLE        -> your LinkedIn profile slug
-  5. YOUR_INSTAGRAM_HANDLE       -> your Instagram handle
-  6. YOUR_EMAIL@example.com      -> your email address
-  7. https://YOUR_PORTFOLIO_URL  -> your portfolio URL (or delete that badge)
-
-  Live demo buttons inside the Projects table are commented out — uncomment
-  them once those apps are deployed.
-
-  Stats reliability note:
-  - Stats & Top Languages use github-stats-extended.vercel.app (maintained
-    drop-in successor to the paused original github-readme-stats instance).
-  - Activity Graph uses Ashutosh00710's Cloudflare Workers endpoint (replaced
-    the deprecated vercel.app domain).
-  - If any shared public host ever hits rate limits, you can self-host it or
-    switch to a scheduled GitHub Action generating SVGs right in this repo.
-  =============================================================================
--->
-
-<!-- ===================== HEADER BANNER ===================== -->
+<!-- Profile README: replace YOUR_* placeholders with your real links. -->
 <div align="center">
-
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1a1b26,100:2b2f4a&height=185&section=header&text=Hey,%20I'm%20Swastik%20Dutta&fontSize=42&fontColor=c0caf5&fontAlignY=38&desc=Full%20Stack%20%26%20Backend%20Developer%20%7C%20Curious%20about%20what%20happens%20under%20the%20hood&descSize=16&descAlignY=62"
-    alt="Swastik Dutta banner"
-    width="100%"
-  />
-
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3800&pause=1400&color=7AA2F7&background=00000000&center=true&vCenter=true&width=680&height=42&lines=Recent+grad+exploring+software+development;Full+Stack+%26+Backend+%E2%80%94+mostly+living+in+the+API+layer;Debugging+on+localhost%2C+learning+how+systems+scale;Building+practical+projects+%26+breaking+things+to+learn"
-      alt="Typing introduction"
-    />
-  </a>
-
-  <p>
-    <img
-      src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=3b5bdb&style=flat-square"
-      alt="Profile views counter"
-    />
-    &nbsp;
-    <img
-      src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-15803d?style=flat-square&labelColor=1a1b26"
-      alt="Open to opportunities"
-    />
-  </p>
-
+  <img src="./assets/profile-banner.svg" alt="Swastik Dutta — Full Stack and Backend Developer" width="100%" />
+  <p><strong>Full Stack &amp; Backend Developer</strong> · Curious about what happens under the hood</p>
+  <p>Recent graduate building practical software, learning system design, and exploring backend engineering.</p>
+  <p><img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&amp;label=Profile%20views&amp;color=7aa2f7&amp;style=flat-square" alt="Profile views" /> <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-15803d?style=flat-square&amp;labelColor=1a1b26" alt="Open to opportunities" /></p>
 </div>
 
 ---
@@ -243,9 +192,6 @@ Not pretending I've mastered these yet — just genuinely having fun digging int
   <em>"First, solve the problem. Then, write the code. Then wonder why it only broke on Monday."</em>
 </p>
 
-<!-- ===================== FOOTER WAVE ===================== -->
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2f4a,50:1a1b26,100:0f172a&height=100&section=footer"
-  alt=""
-  width="100%"
-/>
+<hr />`n<p align="center"><sub>Thanks for stopping by — feel free to explore the projects above.</sub></p>
+
+
